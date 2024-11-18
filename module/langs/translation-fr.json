@@ -49,5 +49,7 @@
     "gdata-import/re-sign-in-another": "Connectez-vous avec un autre compte",
     "gdata-import/please-signin": "Veuillez vous connecter et autoriser l'accès à vos données Google",
     "gdata-exporter/export-to-google-drive": "Projet OpenRefine archivé dans Google Drive…",
-    "gdata-parsing/disable-auto-preview": "Désactiver l'aperçu automatique"
+    "gdata-parsing/disable-auto-preview": "Désactiver l'aperçu automatique",
+    "gdata-import/please-name-project": "Veuillez donner un nom au projet.",
+    "gdata-import/errors": "Erreurs:\n$1"
 }
