@@ -44,5 +44,7 @@
     "gdata-parsing/parse": "linia(e) jako nagłówki kolumn",
     "gdata-source/alert-url": "Należy określić adres internetowy (URL) do zaimportowania.",
     "gdata-exporter/export-to-google-drive": "Archiwum projektu OpenRefine na Dysk Google…",
-    "gdata-exporter/enter-filename": "Wpisz nazwę pliku do eksportu projektu na Dysk Google"
+    "gdata-exporter/enter-filename": "Wpisz nazwę pliku do eksportu projektu na Dysk Google",
+    "gdata-import/errors": "Błędy:\n $1",
+    "gdata-import/please-name-project": "Prosimy nazwać projekt."
 }
