@@ -34,7 +34,7 @@
     "gdata-parsing/conf-pars": "Nastavit možnosti parsování",
     "gdata-parsing/start-over": "&laquo; Začít znovu",
     "gdata-import/re-sign-in-another": "Přihlásit se pod jiným účtem",
-    "gdata-import/retrieving": "Načítání dokumentů z Google Docs",
+    "gdata-import/retrieving": "Načítání dokumentů z Google Docs …",
     "gdata-import/sign-out": "Odhlásit se",
     "gdata-import/sign-in": "Přihlášit se",
     "gdata-import/please-signin": "Přihlaste se a autorizuje přístup k vašim datům na Googlu",
@@ -44,5 +44,7 @@
     "gdata-import/title": "Veřejné dokumenty",
     "gdata-import/creating": "Vytváření projektu…",
     "gdata-import/preparing": "Příprava…",
-    "gdata-parsing/disable-auto-preview": "Vypnout automatický náhled"
+    "gdata-parsing/disable-auto-preview": "Vypnout automatický náhled",
+    "gdata-import/please-name-project": "Uveďte název projektu.",
+    "gdata-import/errors": "Chyby:\n $1"
 }
