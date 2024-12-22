@@ -2,7 +2,7 @@
     "gdata-import/preparing": "Préparation…",
     "gdata-import/creating": "Création du projet…",
     "gdata-import/title": "Documents publics",
-    "gdata-import/import-by-url": "Importer un tableau <em>public</em> Google Spreadsheet par son URL :",
+    "gdata-import/import-by-url": "Importer un tableau <em>public</em> Google Spreadsheet via son URL :",
     "gdata-import/next->": "Suivant &raquo;",
     "gdata-import/auth-doc": "Documents autorisés",
     "gdata-import/please": "Merci",
