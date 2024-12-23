@@ -13,7 +13,7 @@
     "gdata-import/re-sign-in": "se reconnecter",
     "gdata-import/another-account": "avec un autre compte",
     "gdata-parsing/start-over": "&laquo; Recommencer",
-    "gdata-parsing/conf-pars": "Configurer les options d’analyse",
+    "gdata-parsing/conf-pars": "Configurer les options d'analyse syntaxique",
     "gdata-parsing/proj-name": "Nom du projet",
     "gdata-parsing/create-proj": "Créer un projet &raquo;",
     "gdata-parsing/updating-preview": "Mise à jour de l’aperçu…",
