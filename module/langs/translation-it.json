@@ -49,5 +49,7 @@
     "gdata-exporter/google-sheets": "Google Sheets…",
     "gdata-import/please-signin": "Per favore, entra e autorizza l'accesso ai tuoi dati Google",
     "gdata-import/re-sign-in-another": "Entra con un account diverso",
-    "gdata-parsing/disable-auto-preview": "Disabilita preview automatica"
+    "gdata-parsing/disable-auto-preview": "Disabilita preview automatica",
+    "gdata-import/please-name-project": "Per favore dai un nome al progetto.",
+    "gdata-import/errors": "Errori:\n· $1"
 }

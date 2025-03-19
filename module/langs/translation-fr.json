@@ -2,7 +2,7 @@
     "gdata-import/preparing": "Préparation…",
     "gdata-import/creating": "Création du projet…",
     "gdata-import/title": "Documents publics",
-    "gdata-import/import-by-url": "Importer un tableau <em>public</em> Google Spreadsheet par son URL :",
+    "gdata-import/import-by-url": "Importer un tableau <em>public</em> Google Spreadsheet via son URL :",
     "gdata-import/next->": "Suivant &raquo;",
     "gdata-import/auth-doc": "Documents autorisés",
     "gdata-import/please": "Merci",
@@ -13,7 +13,7 @@
     "gdata-import/re-sign-in": "se reconnecter",
     "gdata-import/another-account": "avec un autre compte",
     "gdata-parsing/start-over": "&laquo; Recommencer",
-    "gdata-parsing/conf-pars": "Configurer les options d’analyse",
+    "gdata-parsing/conf-pars": "Configurer les options d'analyse syntaxique",
     "gdata-parsing/proj-name": "Nom du projet",
     "gdata-parsing/create-proj": "Créer un projet &raquo;",
     "gdata-parsing/updating-preview": "Mise à jour de l’aperçu…",
@@ -49,5 +49,7 @@
     "gdata-import/re-sign-in-another": "Connectez-vous avec un autre compte",
     "gdata-import/please-signin": "Veuillez vous connecter et autoriser l'accès à vos données Google",
     "gdata-exporter/export-to-google-drive": "Projet OpenRefine archivé dans Google Drive…",
-    "gdata-parsing/disable-auto-preview": "Désactiver l'aperçu automatique"
+    "gdata-parsing/disable-auto-preview": "Désactiver l'aperçu automatique",
+    "gdata-import/please-name-project": "Veuillez donner un nom au projet.",
+    "gdata-import/errors": "Erreurs:\n$1"
 }
