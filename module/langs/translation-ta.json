@@ -20,7 +20,7 @@
     "gdata-import/retrieving": "கூகிள் டாக்ச் ஆவணங்களை மீட்டெடுப்பது…",
     "gdata-import/re-sign-in-another": "வெவ்வேறு கணக்கில் உள்நுழைக",
     "gdata-import/please-name-project": "திட்டத்திற்கு பெயரிடுங்கள்.",
-    "gdata-import/errors": "பிழைகள்:\n $ 1",
+    "gdata-import/errors": "பிழைகள்:\n$1",
     "gdata-parsing/worksheet": "பணித்தாள்",
     "gdata-parsing/parse-next": "அடுத்து பாகுபடுத்துங்கள்",
     "gdata-parsing/parse": "நெடுவரிசை தலைப்புகளாக வரி (கள்)",
