@@ -2,7 +2,7 @@
     "gdata-import/preparing": "Förbereder…",
     "gdata-import/creating": "Skapar projekt…",
     "gdata-import/title": "Offentliga dokument",
-    "gdata-import/import-by-url": "Importera ett <em>offentligt</em> Google-kalkylblad eller en Google Fusion Table via dess URL:",
+    "gdata-import/import-by-url": "Importera ett <em>offentligt</em> kalkylark från Google Kalkylark eller en Google Fusion Tables-tabell via dess URL:",
     "gdata-import/next->": "Nästa &raquo;",
     "gdata-import/auth-doc": "Auktoriserade dokument",
     "gdata-import/please": "Var god",
@@ -38,8 +38,8 @@
     "gdata-exporter/uploading": "Laddar upp…",
     "gdata-exporter/upload-error": "Uppladdningsfel: ",
     "gdata-exporter/upload-success": "Projektet laddades upp till Google Drive med ID ",
-    "gdata-exporter/new-spreadsheet": "Ett nytt Google-kalkylblad",
-    "gdata-exporter/enter-spreadsheet": "Ange ett namn för det nya Google-kalkylbladet",
+    "gdata-exporter/new-spreadsheet": "Ett nytt kalkylark i Google Kalkylark",
+    "gdata-exporter/enter-spreadsheet": "Ange ett namn för det nya kalkylarket i Google Kalkylark",
     "gdata-auth/authorize-label": "OpenRefine – auktorisering",
     "gdata-auth/authorized-label": "Auktoriseringen är slutförd. Stäng fönstret och återgå till OpenRefine."
 }
