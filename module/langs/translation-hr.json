@@ -1,4 +1,5 @@
 {
     "gdata-source/type": "Vrsta",
-    "gdata-source/title": "Naslov"
+    "gdata-source/title": "Naslov",
+    "gdata-import/re-sign-in-another": "Prijavi se s jednim drugim računom"
 }
