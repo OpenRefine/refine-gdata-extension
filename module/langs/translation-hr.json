@@ -1,5 +1,7 @@
 {
     "gdata-source/type": "Vrsta",
     "gdata-source/title": "Naslov",
-    "gdata-import/re-sign-in-another": "Prijavi se s jednim drugim računom"
+    "gdata-import/re-sign-in-another": "Prijavi se s jednim drugim računom",
+    "gdata-parsing/option": "Opcije",
+    "gdata-parsing/worksheet": "Radni listovi"
 }
