@@ -41,5 +41,15 @@
     "gdata-exporter/new-spreadsheet": "Ett nytt kalkylark i Google Kalkylark",
     "gdata-exporter/enter-spreadsheet": "Ange ett namn för det nya kalkylarket i Google Kalkylark",
     "gdata-auth/authorize-label": "OpenRefine – auktorisering",
-    "gdata-auth/authorized-label": "Auktoriseringen är slutförd. Stäng fönstret och återgå till OpenRefine."
+    "gdata-auth/authorized-label": "Auktoriseringen är slutförd. Stäng fönstret och återgå till OpenRefine.",
+    "gdata-import/please-signin": "Logga in och ge behörighet för att komma åt dina Google-data",
+    "gdata-import/re-sign-in-another": "Logga in med ett annat konto",
+    "gdata-import/please-name-project": "Ange ett projektnamn.",
+    "gdata-import/errors": "Fel:\n $1",
+    "gdata-parsing/disable-auto-preview": "Inaktivera automatisk förhandsvisning",
+    "gdata-exporter/export-to-google-drive": "OpenRefine-projektarkiv till Google Drive…",
+    "gdata-exporter/google-sheets": "Google Kalkylark…",
+    "gdata-exporter/upload-google-drive-success": "Projektet har laddats upp till Google Drive ",
+    "gdata-exporter/upload-google-sheets-success": "Projektet har laddats upp till Google Drive ",
+    "gdata-exporter/enter-filename": "Ange ett filnamn för projektexporten i Google Drive"
 }
